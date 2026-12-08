@@ -31,6 +31,19 @@ text:hover + .dl_el {display:block;}
   #main:has(.bar-item:hover) .bar-item:hover .pll {stroke-width:3;}
   #main:has(.bar-item:hover) .bar-item:hover .pldlm {stroke-width:2;}
   #main:has(.bar-item:hover) .bar-item:hover .thick {stroke-width:12;}
+  #main .bar-legend-item .pl {transition: all 0.2s ease;}
+  #main:has(.bar-item:hover, .bar-legend-item:hover) .bar-legend-item .pl {opacity:0.6;}
+  #main:has(.bar-legend-item:hover) .bar-item .pl {opacity:0.6;}
+  #main:has(.bar-legend-item:hover) .bar-item .thick {stroke-width:1;}
+  #main:has(.bar-legend-item:hover) .bar-legend-item:hover .pl {opacity:1;}
+  #main:has(.bar-item.pl_2:hover) .bar-legend-item.pl_2 .pl, #main:has(.bar-legend-item.pl_2:hover) .bar-item.pl_2 .pl {opacity:1;}
+  #main:has(.bar-legend-item.pl_2:hover) .bar-item.pl_2 .pll {stroke-width:3;}
+  #main:has(.bar-legend-item.pl_2:hover) .bar-item.pl_2 .pldlm {stroke-width:2;}
+  #main:has(.bar-legend-item.pl_2:hover) .bar-item.pl_2 .thick {stroke-width:12;}
+  #main:has(.bar-item.pl_3:hover) .bar-legend-item.pl_3 .pl, #main:has(.bar-legend-item.pl_3:hover) .bar-item.pl_3 .pl {opacity:1;}
+  #main:has(.bar-legend-item.pl_3:hover) .bar-item.pl_3 .pll {stroke-width:3;}
+  #main:has(.bar-legend-item.pl_3:hover) .bar-item.pl_3 .pldlm {stroke-width:2;}
+  #main:has(.bar-legend-item.pl_3:hover) .bar-item.pl_3 .thick {stroke-width:12;}
 </style>
 <defs>
   <clipPath id="axis_clip"><rect x="145.8" y="54.2" width="761.2" height="505.4" /></clipPath>
@@ -159,14 +172,18 @@ text:hover + .dl_el {display:block;}
     <rect transform="translate(862.0,332.7)" width="294.0" height="21.6" fill="#FFF"/>
     <text class="pl" transform="translate(862.0,332.7)" dy="18.0" font-size="18.00" fill="#808080" stroke="none">Target capture rate: 33000 m³/month</text>
     <text class="pl" transform="translate(862.0,354.3)" dy="18.0" font-size="18.00" fill="#808080" stroke="none">Last six months: 17000&#8211;19000 m³/month</text>
+  <g class="bar-legend-item pl_2">
     <g stroke="none" stroke-width="0.9000"  >
       <polygon class="pl" points="860.7,112.2 860.7,90.5 889.3,90.5 889.3,112.2" fill="#D98866"/>
     </g>
     <text class="pl" transform="translate(897.7,102.7)" dy="7.3" font-size="24.30" fill="#808080" stroke="none">Shipped from Brevik (upper)</text>
+  </g>
+  <g class="bar-legend-item pl_3">
     <g stroke="none" stroke-width="0.9000"  >
       <polygon class="pl" points="860.7,82.9 860.7,61.1 889.3,61.1 889.3,82.9" fill="#4C90BD"/>
     </g>
     <text class="pl" transform="translate(897.7,73.4)" dy="7.3" font-size="24.30" fill="#808080" stroke="none">Shipped from Brevik (lower)</text>
+  </g>
 <text transform="translate(160.0,665.7)" font-size="19.80" font-family="Helvetica" fill="#BFBFBF" stroke="none" xml:space="preserve">Robbie Andrew   &#9679;   Data: Derived from Kystverket   &#9679;   Final departure shown: 30 Nov 2026</text>
 <g>
 <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank">
