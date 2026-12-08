@@ -1,4 +1,4 @@
-<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" height="100%" viewBox="0 0 1200.000 674.916">
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" height="100%" viewBox="0 0 1200.000 674.466">
 <title>Half-Yearly sales of new heavy-duty vehicles: Poland</title>
 <style type="text/css">
   #main {font-family:Helvetica,Arial,sans-serif; font-size:27.00px;
@@ -17,37 +17,13 @@
 .dl_el {display:none;pointer-events:none;}
 .cc:hover + .dl_el {display:block;}
 text:hover + .dl_el {display:block;}
-  #areas .pl {transition: all 0.2s ease;}
-  #areas:hover .pl {opacity:0.5;}
-  #areas:hover .thick {stroke-width:1;}
-  #areas:hover .pg_1:hover .pl {opacity:1;}
-  #areas:hover .pg_1:hover .pll {stroke-width:3;}
-  #areas:hover .pg_1:hover .pldlm {stroke-width:2;}
-  #areas:hover .pg_1:hover .thick {stroke-width:12;}
-  #areas:hover .pg_2:hover .pl {opacity:1;}
-  #areas:hover .pg_2:hover .pll {stroke-width:3;}
-  #areas:hover .pg_2:hover .pldlm {stroke-width:2;}
-  #areas:hover .pg_2:hover .thick {stroke-width:12;}
-  #areas:hover .pg_3:hover .pl {opacity:1;}
-  #areas:hover .pg_3:hover .pll {stroke-width:3;}
-  #areas:hover .pg_3:hover .pldlm {stroke-width:2;}
-  #areas:hover .pg_3:hover .thick {stroke-width:12;}
-  #areas:hover .pg_4:hover .pl {opacity:1;}
-  #areas:hover .pg_4:hover .pll {stroke-width:3;}
-  #areas:hover .pg_4:hover .pldlm {stroke-width:2;}
-  #areas:hover .pg_4:hover .thick {stroke-width:12;}
-  #areas:hover .pg_5:hover .pl {opacity:1;}
-  #areas:hover .pg_5:hover .pll {stroke-width:3;}
-  #areas:hover .pg_5:hover .pldlm {stroke-width:2;}
-  #areas:hover .pg_5:hover .thick {stroke-width:12;}
-  #areas:hover .pg_6:hover .pl {opacity:1;}
-  #areas:hover .pg_6:hover .pll {stroke-width:3;}
-  #areas:hover .pg_6:hover .pldlm {stroke-width:2;}
-  #areas:hover .pg_6:hover .thick {stroke-width:12;}
-  #areas:hover .pg_7:hover .pl {opacity:1;}
-  #areas:hover .pg_7:hover .pll {stroke-width:3;}
-  #areas:hover .pg_7:hover .pldlm {stroke-width:2;}
-  #areas:hover .pg_7:hover .thick {stroke-width:12;}
+  #main .area-item .pl {transition: all 0.2s ease;}
+  #main:has(.area-item:hover) .area-item .pl {opacity:0.5;}
+  #main:has(.area-item:hover) .area-item .thick {stroke-width:1;}
+  #main:has(.area-item:hover) .area-item:hover .pl {opacity:1;}
+  #main:has(.area-item:hover) .area-item:hover .pll {stroke-width:3;}
+  #main:has(.area-item:hover) .area-item:hover .pldlm {stroke-width:2;}
+  #main:has(.area-item:hover) .area-item:hover .thick {stroke-width:12;}
   #lines .pl {transition: all 0.2s ease;}
   #lines:hover .pl {opacity:0.3;}
   #lines:hover .thick {stroke-width:1;}
@@ -165,142 +141,140 @@ text:hover + .dl_el {display:block;}
   #lines:hover .pl_28:hover .thick {stroke-width:12;}
 </style>
 <defs>
-  <clipPath id="axis_clip"><rect x="145.8" y="54.2" width="761.2" height="505.8" /></clipPath>
-  <path id="line_y" d="M 0,53.993 v 506.187" stroke="#4D4D4D" stroke-opacity="0.15" stroke-width="1.00"/>
+  <clipPath id="axis_clip"><rect x="145.8" y="54.2" width="761.2" height="505.4" /></clipPath>
+  <path id="line_y" d="M 0,53.957 v 505.849" stroke="#4D4D4D" stroke-opacity="0.15" stroke-width="1.00"/>
   <path id="line_x" d="M 145.600,0 h 761.600" stroke="#4D4D4D" stroke-opacity="0.15" stroke-width="1.00"/>
   <path id="tick_y" d="M 145.600,0 h -6.000" stroke="#808080" stroke-width="0.90"/>
-  <path id="tick_x" d="M 0,560.180 v 6.000" stroke="#808080" stroke-width="0.90"/>
-  <symbol id="line_1" viewBox="0 0 1200.000 674.916">
-<polyline class="pl" points="145.6,104.5 145.6,171.4 272.5,171.4 272.5,248.3 399.5,248.3 399.5,184.1 526.4,184.1 526.4,195.0 653.3,195.0 653.3,102.4 780.3,102.4" stroke="#000" stroke-width="0.90" stroke-opacity="1.00" fill="none" clip-path="url(#axis_clip)"/>
+  <path id="tick_x" d="M 0,559.807 v 6.000" stroke="#808080" stroke-width="0.90"/>
+  <symbol id="line_1" viewBox="0 0 1200.000 674.466">
+<polyline class="pl" points="145.6,104.5 145.6,171.3 272.5,171.3 272.5,248.1 399.5,248.1 399.5,183.9 526.4,183.9 526.4,194.9 653.3,194.9 653.3,102.3 780.3,102.3" stroke="#000" stroke-width="0.90" stroke-opacity="1.00" fill="none" clip-path="url(#axis_clip)"/>
   </symbol>
-  <symbol id="line_2" viewBox="0 0 1200.000 674.916">
-<polyline class="pl" points="145.6,108.4 145.6,173.1 272.5,173.1 272.5,249.8 399.5,249.8 399.5,186.3 526.4,186.3 526.4,197.6 653.3,197.6 653.3,105.9 780.3,105.9" stroke="#000" stroke-width="0.90" stroke-opacity="1.00" fill="none" clip-path="url(#axis_clip)"/>
+  <symbol id="line_2" viewBox="0 0 1200.000 674.466">
+<polyline class="pl" points="145.6,108.3 145.6,173.0 272.5,173.0 272.5,249.7 399.5,249.7 399.5,186.2 526.4,186.2 526.4,197.5 653.3,197.5 653.3,105.9 780.3,105.9" stroke="#000" stroke-width="0.90" stroke-opacity="1.00" fill="none" clip-path="url(#axis_clip)"/>
   </symbol>
-  <symbol id="line_3" viewBox="0 0 1200.000 674.916">
-<polyline class="pl" points="145.6,109.1 145.6,174.3 272.5,174.3 272.5,250.6 399.5,250.6 399.5,187.3 526.4,187.3 526.4,199.6 653.3,199.6 653.3,107.6 780.3,107.6" stroke="#000" stroke-width="0.90" stroke-opacity="1.00" fill="none" clip-path="url(#axis_clip)"/>
+  <symbol id="line_3" viewBox="0 0 1200.000 674.466">
+<polyline class="pl" points="145.6,109.1 145.6,174.2 272.5,174.2 272.5,250.4 399.5,250.4 399.5,187.2 526.4,187.2 526.4,199.5 653.3,199.5 653.3,107.5 780.3,107.5" stroke="#000" stroke-width="0.90" stroke-opacity="1.00" fill="none" clip-path="url(#axis_clip)"/>
   </symbol>
-  <symbol id="line_4" viewBox="0 0 1200.000 674.916">
-<polyline class="pl" points="145.6,109.1 145.6,174.3 272.5,174.3 272.5,250.6 399.5,250.6 399.5,187.3 526.4,187.3 526.4,199.6 653.3,199.6 653.3,107.6 780.3,107.6" stroke="#000" stroke-width="0.90" stroke-opacity="1.00" fill="none" clip-path="url(#axis_clip)"/>
+  <symbol id="line_4" viewBox="0 0 1200.000 674.466">
+<polyline class="pl" points="145.6,109.1 145.6,174.2 272.5,174.2 272.5,250.4 399.5,250.4 399.5,187.2 526.4,187.2 526.4,199.5 653.3,199.5 653.3,107.5 780.3,107.5" stroke="#000" stroke-width="0.90" stroke-opacity="1.00" fill="none" clip-path="url(#axis_clip)"/>
   </symbol>
-  <symbol id="line_5" viewBox="0 0 1200.000 674.916">
-<polyline class="pl" points="145.6,109.1 145.6,174.3 272.5,174.3 272.5,250.6 399.5,250.6 399.5,187.3 526.4,187.3 526.4,199.6 653.3,199.6 653.3,107.6 780.3,107.6" stroke="#000" stroke-width="0.90" stroke-opacity="1.00" fill="none" clip-path="url(#axis_clip)"/>
+  <symbol id="line_5" viewBox="0 0 1200.000 674.466">
+<polyline class="pl" points="145.6,109.1 145.6,174.2 272.5,174.2 272.5,250.4 399.5,250.4 399.5,187.2 526.4,187.2 526.4,199.5 653.3,199.5 653.3,107.5 780.3,107.5" stroke="#000" stroke-width="0.90" stroke-opacity="1.00" fill="none" clip-path="url(#axis_clip)"/>
   </symbol>
-  <symbol id="line_6" viewBox="0 0 1200.000 674.916">
-<polyline class="pl" points="145.6,109.1 145.6,174.3 272.5,174.3 272.5,250.6 399.5,250.6 399.5,187.3 526.4,187.3 526.4,199.6 653.3,199.6 653.3,107.6 780.3,107.6" stroke="#000" stroke-width="0.90" stroke-opacity="1.00" fill="none" clip-path="url(#axis_clip)"/>
+  <symbol id="line_6" viewBox="0 0 1200.000 674.466">
+<polyline class="pl" points="145.6,109.1 145.6,174.2 272.5,174.2 272.5,250.4 399.5,250.4 399.5,187.2 526.4,187.2 526.4,199.5 653.3,199.5 653.3,107.5 780.3,107.5" stroke="#000" stroke-width="0.90" stroke-opacity="1.00" fill="none" clip-path="url(#axis_clip)"/>
   </symbol>
-  <symbol id="line_7" viewBox="0 0 1200.000 674.916">
-<polyline class="pl" points="145.6,109.1 145.6,174.3 272.5,174.3 272.5,250.6 399.5,250.6 399.5,187.3 526.4,187.3 526.4,199.6 653.3,199.6 653.3,107.6 780.3,107.6" stroke="#000" stroke-width="0.90" stroke-opacity="1.00" fill="none" clip-path="url(#axis_clip)"/>
+  <symbol id="line_7" viewBox="0 0 1200.000 674.466">
+<polyline class="pl" points="145.6,109.1 145.6,174.2 272.5,174.2 272.5,250.4 399.5,250.4 399.5,187.2 526.4,187.2 526.4,199.5 653.3,199.5 653.3,107.5 780.3,107.5" stroke="#000" stroke-width="0.90" stroke-opacity="1.00" fill="none" clip-path="url(#axis_clip)"/>
   </symbol>
-  <symbol id="line_8" viewBox="0 0 1200.000 674.916">
-<polyline class="pl" points="145.6,108.4 145.6,173.1 272.5,173.1 272.5,249.8 399.5,249.8 399.5,186.3 526.4,186.3 526.4,197.6 653.3,197.6 653.3,105.9 780.3,105.9" stroke="#000" stroke-width="0.90" stroke-opacity="1.00" fill="none" clip-path="url(#axis_clip)"/>
+  <symbol id="line_8" viewBox="0 0 1200.000 674.466">
+<polyline class="pl" points="145.6,108.3 145.6,173.0 272.5,173.0 272.5,249.7 399.5,249.7 399.5,186.2 526.4,186.2 526.4,197.5 653.3,197.5 653.3,105.9 780.3,105.9" stroke="#000" stroke-width="0.90" stroke-opacity="1.00" fill="none" clip-path="url(#axis_clip)"/>
   </symbol>
-  <symbol id="line_9" viewBox="0 0 1200.000 674.916">
-<polyline class="pl" points="145.6,109.1 145.6,174.3 272.5,174.3 272.5,250.6 399.5,250.6 399.5,187.3 526.4,187.3 526.4,199.6 653.3,199.6 653.3,107.6 780.3,107.6" stroke="#000" stroke-width="0.90" stroke-opacity="1.00" fill="none" clip-path="url(#axis_clip)"/>
+  <symbol id="line_9" viewBox="0 0 1200.000 674.466">
+<polyline class="pl" points="145.6,109.1 145.6,174.2 272.5,174.2 272.5,250.4 399.5,250.4 399.5,187.2 526.4,187.2 526.4,199.5 653.3,199.5 653.3,107.5 780.3,107.5" stroke="#000" stroke-width="0.90" stroke-opacity="1.00" fill="none" clip-path="url(#axis_clip)"/>
   </symbol>
-  <symbol id="line_10" viewBox="0 0 1200.000 674.916">
-<polyline class="pl" points="145.6,109.1 145.6,174.3 272.5,174.3 272.5,250.6 399.5,250.6 399.5,187.3 526.4,187.3 526.4,199.6 653.3,199.6 653.3,107.6 780.3,107.6" stroke="#000" stroke-width="0.90" stroke-opacity="1.00" fill="none" clip-path="url(#axis_clip)"/>
+  <symbol id="line_10" viewBox="0 0 1200.000 674.466">
+<polyline class="pl" points="145.6,109.1 145.6,174.2 272.5,174.2 272.5,250.4 399.5,250.4 399.5,187.2 526.4,187.2 526.4,199.5 653.3,199.5 653.3,107.5 780.3,107.5" stroke="#000" stroke-width="0.90" stroke-opacity="1.00" fill="none" clip-path="url(#axis_clip)"/>
   </symbol>
-  <symbol id="line_11" viewBox="0 0 1200.000 674.916">
-<polyline class="pl" points="145.6,109.1 145.6,174.3 272.5,174.3 272.5,250.6 399.5,250.6 399.5,187.3 526.4,187.3 526.4,199.6 653.3,199.6 653.3,107.6 780.3,107.6" stroke="#000" stroke-width="0.90" stroke-opacity="1.00" fill="none" clip-path="url(#axis_clip)"/>
+  <symbol id="line_11" viewBox="0 0 1200.000 674.466">
+<polyline class="pl" points="145.6,109.1 145.6,174.2 272.5,174.2 272.5,250.4 399.5,250.4 399.5,187.2 526.4,187.2 526.4,199.5 653.3,199.5 653.3,107.5 780.3,107.5" stroke="#000" stroke-width="0.90" stroke-opacity="1.00" fill="none" clip-path="url(#axis_clip)"/>
   </symbol>
-  <symbol id="line_12" viewBox="0 0 1200.000 674.916">
-<polyline class="pl" points="145.6,109.1 145.6,174.3 272.5,174.3 272.5,250.6 399.5,250.6 399.5,187.3 526.4,187.3 526.4,199.6 653.3,199.6 653.3,107.6 780.3,107.6" stroke="#000" stroke-width="0.90" stroke-opacity="1.00" fill="none" clip-path="url(#axis_clip)"/>
+  <symbol id="line_12" viewBox="0 0 1200.000 674.466">
+<polyline class="pl" points="145.6,109.1 145.6,174.2 272.5,174.2 272.5,250.4 399.5,250.4 399.5,187.2 526.4,187.2 526.4,199.5 653.3,199.5 653.3,107.5 780.3,107.5" stroke="#000" stroke-width="0.90" stroke-opacity="1.00" fill="none" clip-path="url(#axis_clip)"/>
   </symbol>
-  <symbol id="line_13" viewBox="0 0 1200.000 674.916">
-<polyline class="pl" points="145.6,109.1 145.6,174.3 272.5,174.3 272.5,250.6 399.5,250.6 399.5,187.3 526.4,187.3 526.4,199.6 653.3,199.6 653.3,107.6 780.3,107.6" stroke="#000" stroke-width="0.90" stroke-opacity="1.00" fill="none" clip-path="url(#axis_clip)"/>
+  <symbol id="line_13" viewBox="0 0 1200.000 674.466">
+<polyline class="pl" points="145.6,109.1 145.6,174.2 272.5,174.2 272.5,250.4 399.5,250.4 399.5,187.2 526.4,187.2 526.4,199.5 653.3,199.5 653.3,107.5 780.3,107.5" stroke="#000" stroke-width="0.90" stroke-opacity="1.00" fill="none" clip-path="url(#axis_clip)"/>
   </symbol>
-  <symbol id="line_14" viewBox="0 0 1200.000 674.916">
-<polyline class="pl" points="145.6,109.1 145.6,174.3 272.5,174.3 272.5,250.6 399.5,250.6 399.5,187.3 526.4,187.3 526.4,199.6 653.3,199.6 653.3,107.6 780.3,107.6" stroke="#000" stroke-width="0.90" stroke-opacity="1.00" fill="none" clip-path="url(#axis_clip)"/>
+  <symbol id="line_14" viewBox="0 0 1200.000 674.466">
+<polyline class="pl" points="145.6,109.1 145.6,174.2 272.5,174.2 272.5,250.4 399.5,250.4 399.5,187.2 526.4,187.2 526.4,199.5 653.3,199.5 653.3,107.5 780.3,107.5" stroke="#000" stroke-width="0.90" stroke-opacity="1.00" fill="none" clip-path="url(#axis_clip)"/>
   </symbol>
-  <symbol id="line_15" viewBox="0 0 1200.000 674.916">
-<polyline class="pl" points="145.6,109.1 145.6,174.3 272.5,174.3 272.5,250.6 399.5,250.6 399.5,187.3 526.4,187.3 526.4,199.6 653.3,199.6 653.3,107.6 780.3,107.6" stroke="#000" stroke-width="0.90" stroke-opacity="1.00" fill="none" clip-path="url(#axis_clip)"/>
+  <symbol id="line_15" viewBox="0 0 1200.000 674.466">
+<polyline class="pl" points="145.6,109.1 145.6,174.2 272.5,174.2 272.5,250.4 399.5,250.4 399.5,187.2 526.4,187.2 526.4,199.5 653.3,199.5 653.3,107.5 780.3,107.5" stroke="#000" stroke-width="0.90" stroke-opacity="1.00" fill="none" clip-path="url(#axis_clip)"/>
   </symbol>
-  <symbol id="line_16" viewBox="0 0 1200.000 674.916">
-<polyline class="pl" points="145.6,109.1 145.6,174.3 272.5,174.3 272.5,250.6 399.5,250.6 399.5,187.3 526.4,187.3 526.4,199.6 653.3,199.6 653.3,107.6 780.3,107.6" stroke="#000" stroke-width="0.90" stroke-opacity="1.00" fill="none" clip-path="url(#axis_clip)"/>
+  <symbol id="line_16" viewBox="0 0 1200.000 674.466">
+<polyline class="pl" points="145.6,109.1 145.6,174.2 272.5,174.2 272.5,250.4 399.5,250.4 399.5,187.2 526.4,187.2 526.4,199.5 653.3,199.5 653.3,107.5 780.3,107.5" stroke="#000" stroke-width="0.90" stroke-opacity="1.00" fill="none" clip-path="url(#axis_clip)"/>
   </symbol>
-  <symbol id="line_17" viewBox="0 0 1200.000 674.916">
-<polyline class="pl" points="145.6,109.1 145.6,174.3 272.5,174.3 272.5,250.6 399.5,250.6 399.5,187.3 526.4,187.3 526.4,199.6 653.3,199.6 653.3,107.6 780.3,107.6" stroke="#000" stroke-width="0.90" stroke-opacity="1.00" fill="none" clip-path="url(#axis_clip)"/>
+  <symbol id="line_17" viewBox="0 0 1200.000 674.466">
+<polyline class="pl" points="145.6,109.1 145.6,174.2 272.5,174.2 272.5,250.4 399.5,250.4 399.5,187.2 526.4,187.2 526.4,199.5 653.3,199.5 653.3,107.5 780.3,107.5" stroke="#000" stroke-width="0.90" stroke-opacity="1.00" fill="none" clip-path="url(#axis_clip)"/>
   </symbol>
-  <symbol id="line_18" viewBox="0 0 1200.000 674.916">
-<polyline class="pl" points="145.6,109.1 145.6,174.3 272.5,174.3 272.5,250.6 399.5,250.6 399.5,187.3 526.4,187.3 526.4,199.6 653.3,199.6 653.3,107.6 780.3,107.6" stroke="#000" stroke-width="0.90" stroke-opacity="1.00" fill="none" clip-path="url(#axis_clip)"/>
+  <symbol id="line_18" viewBox="0 0 1200.000 674.466">
+<polyline class="pl" points="145.6,109.1 145.6,174.2 272.5,174.2 272.5,250.4 399.5,250.4 399.5,187.2 526.4,187.2 526.4,199.5 653.3,199.5 653.3,107.5 780.3,107.5" stroke="#000" stroke-width="0.90" stroke-opacity="1.00" fill="none" clip-path="url(#axis_clip)"/>
   </symbol>
-  <symbol id="line_19" viewBox="0 0 1200.000 674.916">
-<polyline class="pl" points="145.6,109.1 145.6,174.3 272.5,174.3 272.5,250.6 399.5,250.6 399.5,187.3 526.4,187.3 526.4,199.6 653.3,199.6 653.3,107.6 780.3,107.6" stroke="#000" stroke-width="0.90" stroke-opacity="1.00" fill="none" clip-path="url(#axis_clip)"/>
+  <symbol id="line_19" viewBox="0 0 1200.000 674.466">
+<polyline class="pl" points="145.6,109.1 145.6,174.2 272.5,174.2 272.5,250.4 399.5,250.4 399.5,187.2 526.4,187.2 526.4,199.5 653.3,199.5 653.3,107.5 780.3,107.5" stroke="#000" stroke-width="0.90" stroke-opacity="1.00" fill="none" clip-path="url(#axis_clip)"/>
   </symbol>
-  <symbol id="line_20" viewBox="0 0 1200.000 674.916">
-<polyline class="pl" points="145.6,109.1 145.6,174.3 272.5,174.3 272.5,250.6 399.5,250.6 399.5,187.3 526.4,187.3 526.4,199.6 653.3,199.6 653.3,107.6 780.3,107.6" stroke="#000" stroke-width="0.90" stroke-opacity="1.00" fill="none" clip-path="url(#axis_clip)"/>
+  <symbol id="line_20" viewBox="0 0 1200.000 674.466">
+<polyline class="pl" points="145.6,109.1 145.6,174.2 272.5,174.2 272.5,250.4 399.5,250.4 399.5,187.2 526.4,187.2 526.4,199.5 653.3,199.5 653.3,107.5 780.3,107.5" stroke="#000" stroke-width="0.90" stroke-opacity="1.00" fill="none" clip-path="url(#axis_clip)"/>
   </symbol>
-  <symbol id="line_21" viewBox="0 0 1200.000 674.916">
-<polyline class="pl" points="145.6,109.1 145.6,174.3 272.5,174.3 272.5,250.6 399.5,250.6 399.5,187.3 526.4,187.3 526.4,199.6 653.3,199.6 653.3,107.6 780.3,107.6" stroke="#000" stroke-width="0.90" stroke-opacity="1.00" fill="none" clip-path="url(#axis_clip)"/>
+  <symbol id="line_21" viewBox="0 0 1200.000 674.466">
+<polyline class="pl" points="145.6,109.1 145.6,174.2 272.5,174.2 272.5,250.4 399.5,250.4 399.5,187.2 526.4,187.2 526.4,199.5 653.3,199.5 653.3,107.5 780.3,107.5" stroke="#000" stroke-width="0.90" stroke-opacity="1.00" fill="none" clip-path="url(#axis_clip)"/>
   </symbol>
-  <symbol id="line_22" viewBox="0 0 1200.000 674.916">
-<polyline class="pl" points="145.6,109.1 145.6,174.3 272.5,174.3 272.5,250.6 399.5,250.6 399.5,187.3 526.4,187.3 526.4,199.6 653.3,199.6 653.3,107.6 780.3,107.6" stroke="#000" stroke-width="0.90" stroke-opacity="1.00" fill="none" clip-path="url(#axis_clip)"/>
+  <symbol id="line_22" viewBox="0 0 1200.000 674.466">
+<polyline class="pl" points="145.6,109.1 145.6,174.2 272.5,174.2 272.5,250.4 399.5,250.4 399.5,187.2 526.4,187.2 526.4,199.5 653.3,199.5 653.3,107.5 780.3,107.5" stroke="#000" stroke-width="0.90" stroke-opacity="1.00" fill="none" clip-path="url(#axis_clip)"/>
   </symbol>
-  <symbol id="line_23" viewBox="0 0 1200.000 674.916">
-<polyline class="pl" points="145.6,109.1 145.6,174.3 272.5,174.3 272.5,250.6 399.5,250.6 399.5,187.3 526.4,187.3 526.4,199.6 653.3,199.6 653.3,107.6 780.3,107.6" stroke="#000" stroke-width="0.90" stroke-opacity="1.00" fill="none" clip-path="url(#axis_clip)"/>
+  <symbol id="line_23" viewBox="0 0 1200.000 674.466">
+<polyline class="pl" points="145.6,109.1 145.6,174.2 272.5,174.2 272.5,250.4 399.5,250.4 399.5,187.2 526.4,187.2 526.4,199.5 653.3,199.5 653.3,107.5 780.3,107.5" stroke="#000" stroke-width="0.90" stroke-opacity="1.00" fill="none" clip-path="url(#axis_clip)"/>
   </symbol>
-  <symbol id="line_24" viewBox="0 0 1200.000 674.916">
-<polyline class="pl" points="145.6,109.1 145.6,174.3 272.5,174.3 272.5,250.6 399.5,250.6 399.5,187.3 526.4,187.3 526.4,199.6 653.3,199.6 653.3,107.6 780.3,107.6" stroke="#000" stroke-width="0.90" stroke-opacity="1.00" fill="none" clip-path="url(#axis_clip)"/>
+  <symbol id="line_24" viewBox="0 0 1200.000 674.466">
+<polyline class="pl" points="145.6,109.1 145.6,174.2 272.5,174.2 272.5,250.4 399.5,250.4 399.5,187.2 526.4,187.2 526.4,199.5 653.3,199.5 653.3,107.5 780.3,107.5" stroke="#000" stroke-width="0.90" stroke-opacity="1.00" fill="none" clip-path="url(#axis_clip)"/>
   </symbol>
-  <symbol id="line_25" viewBox="0 0 1200.000 674.916">
-<polyline class="pl" points="145.6,109.1 145.6,174.3 272.5,174.3 272.5,250.6 399.5,250.6 399.5,187.3 526.4,187.3 526.4,199.6 653.3,199.6 653.3,107.6 780.3,107.6" stroke="#000" stroke-width="0.90" stroke-opacity="1.00" fill="none" clip-path="url(#axis_clip)"/>
+  <symbol id="line_25" viewBox="0 0 1200.000 674.466">
+<polyline class="pl" points="145.6,109.1 145.6,174.2 272.5,174.2 272.5,250.4 399.5,250.4 399.5,187.2 526.4,187.2 526.4,199.5 653.3,199.5 653.3,107.5 780.3,107.5" stroke="#000" stroke-width="0.90" stroke-opacity="1.00" fill="none" clip-path="url(#axis_clip)"/>
   </symbol>
-  <symbol id="line_26" viewBox="0 0 1200.000 674.916">
-<polyline class="pl" points="145.6,109.1 145.6,174.3 272.5,174.3 272.5,250.6 399.5,250.6 399.5,187.3 526.4,187.3 526.4,199.6 653.3,199.6 653.3,107.6 780.3,107.6" stroke="#000" stroke-width="0.90" stroke-opacity="1.00" fill="none" clip-path="url(#axis_clip)"/>
+  <symbol id="line_26" viewBox="0 0 1200.000 674.466">
+<polyline class="pl" points="145.6,109.1 145.6,174.2 272.5,174.2 272.5,250.4 399.5,250.4 399.5,187.2 526.4,187.2 526.4,199.5 653.3,199.5 653.3,107.5 780.3,107.5" stroke="#000" stroke-width="0.90" stroke-opacity="1.00" fill="none" clip-path="url(#axis_clip)"/>
   </symbol>
-  <symbol id="line_27" viewBox="0 0 1200.000 674.916">
-<polyline class="pl" points="145.6,109.1 145.6,174.3 272.5,174.3 272.5,250.6 399.5,250.6 399.5,187.3 526.4,187.3 526.4,199.6 653.3,199.6 653.3,107.6 780.3,107.6" stroke="#000" stroke-width="0.90" stroke-opacity="1.00" fill="none" clip-path="url(#axis_clip)"/>
+  <symbol id="line_27" viewBox="0 0 1200.000 674.466">
+<polyline class="pl" points="145.6,109.1 145.6,174.2 272.5,174.2 272.5,250.4 399.5,250.4 399.5,187.2 526.4,187.2 526.4,199.5 653.3,199.5 653.3,107.5 780.3,107.5" stroke="#000" stroke-width="0.90" stroke-opacity="1.00" fill="none" clip-path="url(#axis_clip)"/>
   </symbol>
-  <symbol id="line_28" viewBox="0 0 1200.000 674.916">
-<polyline class="pl" points="145.6,109.1 145.6,174.3 272.5,174.3 272.5,250.6 399.5,250.6 399.5,187.3 526.4,187.3 526.4,199.6 653.3,199.6 653.3,107.6 780.3,107.6" stroke="#000" stroke-width="0.90" stroke-opacity="1.00" fill="none" clip-path="url(#axis_clip)"/>
+  <symbol id="line_28" viewBox="0 0 1200.000 674.466">
+<polyline class="pl" points="145.6,109.1 145.6,174.2 272.5,174.2 272.5,250.4 399.5,250.4 399.5,187.2 526.4,187.2 526.4,199.5 653.3,199.5 653.3,107.5 780.3,107.5" stroke="#000" stroke-width="0.90" stroke-opacity="1.00" fill="none" clip-path="url(#axis_clip)"/>
   </symbol>
 </defs>
 <g id="main">
-<text class="ticklabel ytl" transform="translate(128.8,568.3)">0</text>
-<text class="ticklabel ytl" transform="translate(128.8,505.0)">5 000</text>
-<text class="ticklabel ytl" transform="translate(128.8,441.7)">10 000</text>
-<text class="ticklabel ytl" transform="translate(128.8,378.5)">15 000</text>
-<text class="ticklabel ytl" transform="translate(128.8,315.2)">20 000</text>
-<text class="ticklabel ytl" transform="translate(128.8,251.9)">25 000</text>
-<text class="ticklabel ytl" transform="translate(128.8,188.6)">30 000</text>
-<text class="ticklabel ytl" transform="translate(128.8,125.4)">35 000</text>
+<text class="ticklabel ytl" transform="translate(128.8,567.9)">0</text>
+<text class="ticklabel ytl" transform="translate(128.8,504.7)">5 000</text>
+<text class="ticklabel ytl" transform="translate(128.8,441.4)">10 000</text>
+<text class="ticklabel ytl" transform="translate(128.8,378.2)">15 000</text>
+<text class="ticklabel ytl" transform="translate(128.8,315.0)">20 000</text>
+<text class="ticklabel ytl" transform="translate(128.8,251.8)">25 000</text>
+<text class="ticklabel ytl" transform="translate(128.8,188.5)">30 000</text>
+<text class="ticklabel ytl" transform="translate(128.8,125.3)">35 000</text>
 <text class="ticklabel ytl" transform="translate(128.8,62.1)">40 000</text>
-<g id="areas">
-  <g class="pg_7">
-    <polygon class="pl" points="18.7,560.2 145.6,104.5 145.6,171.4 272.5,171.4 272.5,248.3 399.5,248.3 399.5,184.1 526.4,184.1 526.4,195.0 653.3,195.0 653.3,102.4 780.3,102.4 780.3,105.9 653.3,105.9 653.3,197.6 526.4,197.6 526.4,186.3 399.5,186.3 399.5,249.8 272.5,249.8 272.5,173.1 145.6,173.1 145.6,108.4 18.7,560.2" stroke="none" stroke-width="0.9000"  fill="#828282" clip-path="url(#axis_clip)"/>
+  <g class="area-item pg_1">
+    <polygon class="pl" points="18.7,559.8 145.6,109.1 145.6,174.2 272.5,174.2 272.5,250.4 399.5,250.4 399.5,187.2 526.4,187.2 526.4,199.5 653.3,199.5 653.3,107.5 780.3,107.5 780.3,559.8 18.7,559.8" stroke="none" stroke-width="0.9000"  fill="#7B6E57" clip-path="url(#axis_clip)"/>
+    <text class="pl" transform="translate(937.2,333.7)" dy="7.6" font-size="25.20" fill="#7B6E57" stroke="none">Diesel</text>
+  </g>
+  <g class="area-item pg_2">
+    <polygon class="pl" points="18.7,559.8 145.6,109.1 145.6,174.2 272.5,174.2 272.5,250.4 399.5,250.4 399.5,187.2 526.4,187.2 526.4,199.5 653.3,199.5 653.3,107.5 780.3,107.5 780.3,107.5 653.3,107.5 653.3,199.5 526.4,199.5 526.4,187.2 399.5,187.2 399.5,250.4 272.5,250.4 272.5,174.2 145.6,174.2 145.6,109.1 18.7,559.8" stroke="none" stroke-width="0.9000"  fill="#7B553E" clip-path="url(#axis_clip)"/>
+    <text class="pl" transform="translate(937.2,176.4)" dy="7.6" font-size="25.20" fill="#7B553E" stroke="none">Petrol</text>
+<polyline class="pl" points="910.8,107.5 911.9,107.8 913.0,108.5 914.0,109.6 914.9,111.1 915.8,112.9 916.6,115.1 917.4,117.6 918.1,120.3 918.8,123.3 919.5,126.4 920.1,129.7 920.7,133.1 921.3,136.6 921.9,140.2 922.5,143.7 923.1,147.3 923.7,150.8 924.3,154.2 924.9,157.5 925.6,160.6 926.3,163.5 927.0,166.3 927.8,168.7 928.6,170.9 929.5,172.8 930.4,174.3 931.4,175.4 932.5,176.1 933.6,176.4" stroke="#7B553E" stroke-width="0.90" stroke-opacity="1.00" fill="none" />
+  </g>
+  <g class="area-item pg_3">
+    <polygon class="pl" points="18.7,559.8 145.6,109.1 145.6,174.2 272.5,174.2 272.5,250.4 399.5,250.4 399.5,187.2 526.4,187.2 526.4,199.5 653.3,199.5 653.3,107.5 780.3,107.5 780.3,107.5 653.3,107.5 653.3,199.5 526.4,199.5 526.4,187.2 399.5,187.2 399.5,250.4 272.5,250.4 272.5,174.2 145.6,174.2 145.6,109.1 18.7,559.8" stroke="none" stroke-width="0.9000"  fill="#85578F" clip-path="url(#axis_clip)"/>
+    <text class="pl" transform="translate(937.2,151.9)" dy="7.6" font-size="25.20" fill="#85578F" stroke="none">LPG</text>
+<polyline class="pl" points="910.8,107.5 911.9,107.7 913.0,108.1 914.0,108.8 914.9,109.8 915.8,111.0 916.6,112.4 917.4,114.0 918.1,115.8 918.8,117.7 919.5,119.7 920.1,121.8 920.7,124.0 921.3,126.3 921.9,128.6 922.5,130.8 923.1,133.1 923.7,135.4 924.3,137.6 924.9,139.7 925.6,141.7 926.3,143.6 927.0,145.4 927.8,147.0 928.6,148.4 929.5,149.6 930.4,150.6 931.4,151.3 932.5,151.7 933.6,151.9" stroke="#85578F" stroke-width="0.90" stroke-opacity="1.00" fill="none" />
+  </g>
+  <g class="area-item pg_4">
+    <polygon class="pl" points="18.7,559.8 145.6,109.1 145.6,174.2 272.5,174.2 272.5,250.4 399.5,250.4 399.5,187.2 526.4,187.2 526.4,199.5 653.3,199.5 653.3,107.5 780.3,107.5 780.3,107.5 653.3,107.5 653.3,199.5 526.4,199.5 526.4,187.2 399.5,187.2 399.5,250.4 272.5,250.4 272.5,174.2 145.6,174.2 145.6,109.1 18.7,559.8" stroke="none" stroke-width="0.9000"  fill="#919452" clip-path="url(#axis_clip)"/>
+    <text class="pl" transform="translate(937.2,127.4)" dy="7.6" font-size="25.20" fill="#919452" stroke="none">Non-plugin hybrid</text>
+<polyline class="pl" points="910.8,107.5 911.9,107.6 913.0,107.8 914.0,108.1 914.9,108.5 915.8,109.1 916.6,109.7 917.4,110.4 918.1,111.2 918.8,112.1 919.5,113.0 920.1,113.9 920.7,114.9 921.3,115.9 921.9,116.9 922.5,118.0 923.1,119.0 923.7,120.0 924.3,121.0 924.9,121.9 925.6,122.8 926.3,123.7 927.0,124.5 927.8,125.2 928.6,125.8 929.5,126.4 930.4,126.8 931.4,127.1 932.5,127.3 933.6,127.4" stroke="#919452" stroke-width="0.90" stroke-opacity="1.00" fill="none" />
+  </g>
+  <g class="area-item pg_5">
+    <polygon class="pl" points="18.7,559.8 145.6,109.1 145.6,174.2 272.5,174.2 272.5,250.4 399.5,250.4 399.5,187.2 526.4,187.2 526.4,199.5 653.3,199.5 653.3,107.5 780.3,107.5 780.3,107.5 653.3,107.5 653.3,199.5 526.4,199.5 526.4,187.2 399.5,187.2 399.5,250.4 272.5,250.4 272.5,174.2 145.6,174.2 145.6,109.1 18.7,559.8" stroke="none" stroke-width="0.9000"  fill="#77AC30" clip-path="url(#axis_clip)"/>
+    <text class="pl" transform="translate(937.2,102.9)" dy="7.6" font-size="25.20" fill="#77AC30" stroke="none">Plugin hybrid</text>
+<polyline class="pl" points="910.8,107.5 911.9,107.5 913.0,107.5 914.0,107.4 914.9,107.3 915.8,107.2 916.6,107.0 917.4,106.8 918.1,106.7 918.8,106.5 919.5,106.3 920.1,106.0 920.7,105.8 921.3,105.6 921.9,105.3 922.5,105.1 923.1,104.9 923.7,104.6 924.3,104.4 924.9,104.2 925.6,104.0 926.3,103.8 927.0,103.6 927.8,103.4 928.6,103.3 929.5,103.2 930.4,103.1 931.4,103.0 932.5,102.9 933.6,102.9" stroke="#77AC30" stroke-width="0.90" stroke-opacity="1.00" fill="none" />
+  </g>
+  <g class="area-item pg_6">
+    <polygon class="pl" points="18.7,559.8 145.6,108.3 145.6,173.0 272.5,173.0 272.5,249.7 399.5,249.7 399.5,186.2 526.4,186.2 526.4,197.5 653.3,197.5 653.3,105.9 780.3,105.9 780.3,107.5 653.3,107.5 653.3,199.5 526.4,199.5 526.4,187.2 399.5,187.2 399.5,250.4 272.5,250.4 272.5,174.2 145.6,174.2 145.6,109.1 18.7,559.8" stroke="none" stroke-width="0.9000"  fill="#6298C6" clip-path="url(#axis_clip)"/>
+    <text class="pl" transform="translate(937.2,78.4)" dy="7.6" font-size="25.20" fill="#6298C6" stroke="none">Battery electric</text>
+<polyline class="pl" points="910.8,106.7 911.9,106.6 913.0,106.3 914.0,105.8 914.9,105.2 915.8,104.5 916.6,103.6 917.4,102.5 918.1,101.4 918.8,100.2 919.5,98.9 920.1,97.6 920.7,96.2 921.3,94.8 921.9,93.3 922.5,91.8 923.1,90.4 923.7,88.9 924.3,87.6 924.9,86.2 925.6,84.9 926.3,83.7 927.0,82.6 927.8,81.6 928.6,80.7 929.5,79.9 930.4,79.3 931.4,78.8 932.5,78.5 933.6,78.4" stroke="#6298C6" stroke-width="0.90" stroke-opacity="1.00" fill="none" />
+  </g>
+  <g class="area-item pg_7">
+    <polygon class="pl" points="18.7,559.8 145.6,104.5 145.6,171.3 272.5,171.3 272.5,248.1 399.5,248.1 399.5,183.9 526.4,183.9 526.4,194.9 653.3,194.9 653.3,102.3 780.3,102.3 780.3,105.9 653.3,105.9 653.3,197.5 526.4,197.5 526.4,186.2 399.5,186.2 399.5,249.7 272.5,249.7 272.5,173.0 145.6,173.0 145.6,108.3 18.7,559.8" stroke="none" stroke-width="0.9000"  fill="#828282" clip-path="url(#axis_clip)"/>
     <text class="pl" transform="translate(937.2,54.0)" dy="7.6" font-size="25.20" fill="#828282" stroke="none">Others</text>
-<polyline class="pl" points="910.8,104.2 911.9,104.0 913.0,103.5 914.0,102.7 914.9,101.6 915.8,100.2 916.6,98.6 917.4,96.8 918.1,94.8 918.8,92.7 919.5,90.4 920.1,88.0 920.7,85.5 921.3,83.0 921.9,80.4 922.5,77.8 923.1,75.2 923.7,72.7 924.3,70.2 924.9,67.8 925.6,65.5 926.3,63.3 927.0,61.4 927.8,59.5 928.6,58.0 929.5,56.6 930.4,55.5 931.4,54.7 932.5,54.2 933.6,54.0" stroke="#828282" stroke-width="0.90" stroke-opacity="1.00" fill="none" />
+<polyline class="pl" points="910.8,104.1 911.9,103.9 913.0,103.4 914.0,102.6 914.9,101.5 915.8,100.1 916.6,98.5 917.4,96.7 918.1,94.7 918.8,92.6 919.5,90.3 920.1,87.9 920.7,85.4 921.3,82.9 921.9,80.3 922.5,77.7 923.1,75.1 923.7,72.6 924.3,70.1 924.9,67.7 925.6,65.4 926.3,63.3 927.0,61.3 927.8,59.5 928.6,57.9 929.5,56.6 930.4,55.5 931.4,54.6 932.5,54.1 933.6,54.0" stroke="#828282" stroke-width="0.90" stroke-opacity="1.00" fill="none" />
   </g>
-  <g class="pg_6">
-    <polygon class="pl" points="18.7,560.2 145.6,108.4 145.6,173.1 272.5,173.1 272.5,249.8 399.5,249.8 399.5,186.3 526.4,186.3 526.4,197.6 653.3,197.6 653.3,105.9 780.3,105.9 780.3,107.6 653.3,107.6 653.3,199.6 526.4,199.6 526.4,187.3 399.5,187.3 399.5,250.6 272.5,250.6 272.5,174.3 145.6,174.3 145.6,109.1 18.7,560.2" stroke="none" stroke-width="0.9000"  fill="#6298C6" clip-path="url(#axis_clip)"/>
-    <text class="pl" transform="translate(937.2,78.8)" dy="7.6" font-size="25.20" fill="#6298C6" stroke="none">Battery electric</text>
-<polyline class="pl" points="910.8,106.8 911.9,106.7 913.0,106.4 914.0,105.9 914.9,105.3 915.8,104.6 916.6,103.7 917.4,102.7 918.1,101.6 918.8,100.4 919.5,99.1 920.1,97.8 920.7,96.4 921.3,95.0 921.9,93.5 922.5,92.1 923.1,90.6 923.7,89.2 924.3,87.8 924.9,86.5 925.6,85.2 926.3,84.0 927.0,82.9 927.8,81.9 928.6,81.0 929.5,80.3 930.4,79.7 931.4,79.2 932.5,78.9 933.6,78.8" stroke="#6298C6" stroke-width="0.90" stroke-opacity="1.00" fill="none" />
-  </g>
-  <g class="pg_5">
-    <polygon class="pl" points="18.7,560.2 145.6,109.1 145.6,174.3 272.5,174.3 272.5,250.6 399.5,250.6 399.5,187.3 526.4,187.3 526.4,199.6 653.3,199.6 653.3,107.6 780.3,107.6 780.3,107.6 653.3,107.6 653.3,199.6 526.4,199.6 526.4,187.3 399.5,187.3 399.5,250.6 272.5,250.6 272.5,174.3 145.6,174.3 145.6,109.1 18.7,560.2" stroke="none" stroke-width="0.9000"  fill="#77AC30" clip-path="url(#axis_clip)"/>
-    <text class="pl" transform="translate(937.2,103.7)" dy="7.6" font-size="25.20" fill="#77AC30" stroke="none">Plugin hybrid</text>
-<polyline class="pl" points="910.8,107.6 911.9,107.6 913.0,107.5 914.0,107.5 914.9,107.4 915.8,107.3 916.6,107.2 917.4,107.0 918.1,106.9 918.8,106.7 919.5,106.5 920.1,106.3 920.7,106.1 921.3,105.9 921.9,105.7 922.5,105.5 923.1,105.3 923.7,105.1 924.3,104.9 924.9,104.7 925.6,104.6 926.3,104.4 927.0,104.2 927.8,104.1 928.6,104.0 929.5,103.9 930.4,103.8 931.4,103.7 932.5,103.7 933.6,103.7" stroke="#77AC30" stroke-width="0.90" stroke-opacity="1.00" fill="none" />
-  </g>
-  <g class="pg_4">
-    <polygon class="pl" points="18.7,560.2 145.6,109.1 145.6,174.3 272.5,174.3 272.5,250.6 399.5,250.6 399.5,187.3 526.4,187.3 526.4,199.6 653.3,199.6 653.3,107.6 780.3,107.6 780.3,107.6 653.3,107.6 653.3,199.6 526.4,199.6 526.4,187.3 399.5,187.3 399.5,250.6 272.5,250.6 272.5,174.3 145.6,174.3 145.6,109.1 18.7,560.2" stroke="none" stroke-width="0.9000"  fill="#919452" clip-path="url(#axis_clip)"/>
-    <text class="pl" transform="translate(937.2,128.5)" dy="7.6" font-size="25.20" fill="#919452" stroke="none">Non-plugin hybrid</text>
-<polyline class="pl" points="910.8,107.6 911.9,107.7 913.0,107.9 914.0,108.2 914.9,108.7 915.8,109.2 916.6,109.9 917.4,110.7 918.1,111.5 918.8,112.4 919.5,113.3 920.1,114.3 920.7,115.4 921.3,116.4 921.9,117.5 922.5,118.6 923.1,119.7 923.7,120.7 924.3,121.8 924.9,122.8 925.6,123.7 926.3,124.6 927.0,125.4 927.8,126.2 928.6,126.9 929.5,127.4 930.4,127.9 931.4,128.2 932.5,128.4 933.6,128.5" stroke="#919452" stroke-width="0.90" stroke-opacity="1.00" fill="none" />
-  </g>
-  <g class="pg_3">
-    <polygon class="pl" points="18.7,560.2 145.6,109.1 145.6,174.3 272.5,174.3 272.5,250.6 399.5,250.6 399.5,187.3 526.4,187.3 526.4,199.6 653.3,199.6 653.3,107.6 780.3,107.6 780.3,107.6 653.3,107.6 653.3,199.6 526.4,199.6 526.4,187.3 399.5,187.3 399.5,250.6 272.5,250.6 272.5,174.3 145.6,174.3 145.6,109.1 18.7,560.2" stroke="none" stroke-width="0.9000"  fill="#85578F" clip-path="url(#axis_clip)"/>
-    <text class="pl" transform="translate(937.2,153.3)" dy="7.6" font-size="25.20" fill="#85578F" stroke="none">LPG</text>
-<polyline class="pl" points="910.8,107.6 911.9,107.7 913.0,108.2 914.0,109.0 914.9,110.0 915.8,111.2 916.6,112.7 917.4,114.3 918.1,116.1 918.8,118.1 919.5,120.2 920.1,122.3 920.7,124.6 921.3,126.9 921.9,129.3 922.5,131.6 923.1,134.0 923.7,136.3 924.3,138.6 924.9,140.8 925.6,142.9 926.3,144.8 927.0,146.6 927.8,148.3 928.6,149.7 929.5,151.0 930.4,152.0 931.4,152.7 932.5,153.2 933.6,153.3" stroke="#85578F" stroke-width="0.90" stroke-opacity="1.00" fill="none" />
-  </g>
-  <g class="pg_2">
-    <polygon class="pl" points="18.7,560.2 145.6,109.1 145.6,174.3 272.5,174.3 272.5,250.6 399.5,250.6 399.5,187.3 526.4,187.3 526.4,199.6 653.3,199.6 653.3,107.6 780.3,107.6 780.3,107.6 653.3,107.6 653.3,199.6 526.4,199.6 526.4,187.3 399.5,187.3 399.5,250.6 272.5,250.6 272.5,174.3 145.6,174.3 145.6,109.1 18.7,560.2" stroke="none" stroke-width="0.9000"  fill="#7B553E" clip-path="url(#axis_clip)"/>
-    <text class="pl" transform="translate(937.2,178.2)" dy="7.6" font-size="25.20" fill="#7B553E" stroke="none">Petrol</text>
-<polyline class="pl" points="910.8,107.6 911.9,107.8 913.0,108.5 914.0,109.7 914.9,111.2 915.8,113.2 916.6,115.4 917.4,117.9 918.1,120.7 918.8,123.8 919.5,127.0 920.1,130.4 920.7,133.8 921.3,137.4 921.9,141.1 922.5,144.7 923.1,148.3 923.7,151.9 924.3,155.4 924.9,158.8 925.6,162.0 926.3,165.0 927.0,167.8 927.8,170.4 928.6,172.6 929.5,174.5 930.4,176.1 931.4,177.2 932.5,177.9 933.6,178.2" stroke="#7B553E" stroke-width="0.90" stroke-opacity="1.00" fill="none" />
-  </g>
-  <g class="pg_1">
-    <polygon class="pl" points="18.7,560.2 145.6,109.1 145.6,174.3 272.5,174.3 272.5,250.6 399.5,250.6 399.5,187.3 526.4,187.3 526.4,199.6 653.3,199.6 653.3,107.6 780.3,107.6 780.3,560.2 18.7,560.2" stroke="none" stroke-width="0.9000"  fill="#7B6E57" clip-path="url(#axis_clip)"/>
-    <text class="pl" transform="translate(937.2,333.9)" dy="7.6" font-size="25.20" fill="#7B6E57" stroke="none">Diesel</text>
-  </g>
-</g>
 <g id="lines">
   <g class="pl_1">
     <use xlink:href="#line_1" class="thick" stroke="#000" stroke-width="3" opacity="0"/>
@@ -415,48 +389,48 @@ text:hover + .dl_el {display:block;}
     <use xlink:href="#line_28" class="pl pll" stroke="#000" stroke-width="0.90"/>
   </g>
 </g>
-    <text class="pl" transform="translate(272.5,573.0) rotate(-90)" dy="8.1" font-size="27.00" fill="#808080" stroke="none" text-anchor="end">2024</text>
-    <text class="pl" transform="translate(526.4,573.0) rotate(-90)" dy="8.1" font-size="27.00" fill="#808080" stroke="none" text-anchor="end">2025</text>
-    <text class="pl" transform="translate(780.3,573.0) rotate(-90)" dy="8.1" font-size="27.00" fill="#808080" stroke="none" text-anchor="end">2026</text>
+    <text class="pl" transform="translate(272.5,572.6) rotate(-90)" dy="8.1" font-size="27.00" fill="#808080" stroke="none" text-anchor="end">2024</text>
+    <text class="pl" transform="translate(526.4,572.6) rotate(-90)" dy="8.1" font-size="27.00" fill="#808080" stroke="none" text-anchor="end">2025</text>
+    <text class="pl" transform="translate(780.3,572.6) rotate(-90)" dy="8.1" font-size="27.00" fill="#808080" stroke="none" text-anchor="end">2026</text>
     <text class="pl" transform="translate(145.6,47.2)" dy="0.0" font-size="27.00" fill="#808080" stroke="none">Half-Yearly sales of new heavy-duty vehicles: Poland</text>
-<text transform="translate(160.0,666.1)" font-size="19.80" font-family="Helvetica" fill="#BFBFBF" stroke="none" xml:space="preserve">Robbie Andrew   &#9679;   Data: PZPM   &#9679;   Through October 2026</text>
+<text transform="translate(160.0,665.7)" font-size="19.80" font-family="Helvetica" fill="#BFBFBF" stroke="none" xml:space="preserve">Robbie Andrew   &#9679;   Data: PZPM   &#9679;   Through November 2026</text>
 <use xlink:href="#line_y" transform="translate(145.6,0)"/>
 <use xlink:href="#line_y" transform="translate(399.5,0)"/>
 <use xlink:href="#line_y" transform="translate(653.3,0)"/>
 <use xlink:href="#line_y" transform="translate(907.2,0)"/>
-<use xlink:href="#line_x" transform="translate(0,560.2)"/>
-<use xlink:href="#line_x" transform="translate(0,496.9)"/>
-<use xlink:href="#line_x" transform="translate(0,433.6)"/>
-<use xlink:href="#line_x" transform="translate(0,370.4)"/>
-<use xlink:href="#line_x" transform="translate(0,307.1)"/>
-<use xlink:href="#line_x" transform="translate(0,243.8)"/>
-<use xlink:href="#line_x" transform="translate(0,180.5)"/>
-<use xlink:href="#line_x" transform="translate(0,117.3)"/>
+<use xlink:href="#line_x" transform="translate(0,559.8)"/>
+<use xlink:href="#line_x" transform="translate(0,496.6)"/>
+<use xlink:href="#line_x" transform="translate(0,433.3)"/>
+<use xlink:href="#line_x" transform="translate(0,370.1)"/>
+<use xlink:href="#line_x" transform="translate(0,306.9)"/>
+<use xlink:href="#line_x" transform="translate(0,243.7)"/>
+<use xlink:href="#line_x" transform="translate(0,180.4)"/>
+<use xlink:href="#line_x" transform="translate(0,117.2)"/>
 <use xlink:href="#line_x" transform="translate(0,54.0)"/>
 <use xlink:href="#tick_x" transform="translate(145.6,0)"/>
 <use xlink:href="#tick_x" transform="translate(399.5,0)"/>
 <use xlink:href="#tick_x" transform="translate(653.3,0)"/>
 <use xlink:href="#tick_x" transform="translate(907.2,0)"/>
-<use xlink:href="#tick_y" transform="translate(0,560.2)"/>
-<use xlink:href="#tick_y" transform="translate(0,496.9)"/>
-<use xlink:href="#tick_y" transform="translate(0,433.6)"/>
-<use xlink:href="#tick_y" transform="translate(0,370.4)"/>
-<use xlink:href="#tick_y" transform="translate(0,307.1)"/>
-<use xlink:href="#tick_y" transform="translate(0,243.8)"/>
-<use xlink:href="#tick_y" transform="translate(0,180.5)"/>
-<use xlink:href="#tick_y" transform="translate(0,117.3)"/>
+<use xlink:href="#tick_y" transform="translate(0,559.8)"/>
+<use xlink:href="#tick_y" transform="translate(0,496.6)"/>
+<use xlink:href="#tick_y" transform="translate(0,433.3)"/>
+<use xlink:href="#tick_y" transform="translate(0,370.1)"/>
+<use xlink:href="#tick_y" transform="translate(0,306.9)"/>
+<use xlink:href="#tick_y" transform="translate(0,243.7)"/>
+<use xlink:href="#tick_y" transform="translate(0,180.4)"/>
+<use xlink:href="#tick_y" transform="translate(0,117.2)"/>
 <use xlink:href="#tick_y" transform="translate(0,54.0)"/>
-<polyline points="145.6,53.993 145.6,560.180 907.2,560.180" stroke="#808080" stroke-width="0.90" fill="none"/>
+<polyline points="145.6,53.957 145.6,559.807 907.2,559.807" stroke="#808080" stroke-width="0.90" fill="none"/>
 <g>
 <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank">
-  <rect x="123.0" y="651.4" width="34" height="17" fill="#FFF" stroke="none" opacity="0.01"/>
-  <g transform="translate(124.0,652.4) scale(0.24)">
+  <rect x="123.0" y="650.9" width="34" height="17" fill="#FFF" stroke="none" opacity="0.01"/>
+  <g transform="translate(124.0,651.9) scale(0.24)">
   <g><circle fill="#FFF" cx="37.79" cy="28.5" r="28.84"/>
      <circle fill="none" cx="37.79" cy="28.5" r="28.84" stroke="#BFBFBF" stroke-width="5.5"/>
      <path fill="#BFBFBF" d="M37.16,23.19 l-4.29,2.23c-0.458-0.951-1.02-1.62-1.69-2c-0.667-0.38-1.29-0.571-1.86-0.571c-2.86,0-4.29,1.89-4.29,5.66 c0,1.71,0.36,3.08,1.09,4.11c0.724,1.03,1.79,1.54,3.2,1.54c1.87,0,3.18-0.915,3.94-2.74l3.94,2 c-0.838,1.56-2,2.79-3.49,3.69c-1.48,0.896-3.12,1.34-4.91,1.34c-2.86,0-5.16-0.875-6.92-2.63 c-1.75-1.75-2.63-4.19-2.63-7.31c0-3.05,0.886-5.47,2.66-7.26c1.77-1.79,4.01-2.69,6.72-2.69 C32.6,18.56,35.44,20.1,37.16,23.19z
               M55.61,23.19l-4.23,2.23c-0.457-0.951-1.02-1.62-1.69-2 c-0.668-0.38-1.31-0.571-1.91-0.571c-2.86,0-4.29,1.89-4.29,5.66c0,1.71,0.363,3.08,1.09,4.11 c0.723,1.03,1.79,1.54,3.2,1.54c1.87,0,3.18-0.915,3.94-2.74l4,2c-0.875,1.56-2.06,2.79-3.54,3.69 c-1.49,0.9-3.11,1.34-4.86,1.34c-2.9,0-5.21-0.875-6.94-2.63c-1.74-1.75-2.6-4.19-2.6-7.31 c0-3.05,0.885-5.47,2.66-7.26c1.77-1.79,4.01-2.69,6.71-2.69C51.12,18.56,53.944,20.1,55.61,23.19z"/>
   </g></g>
-  <g transform="translate(140.2,652.4) scale(0.24)">
+  <g transform="translate(140.2,651.9) scale(0.24)">
   <g><circle fill="#FFF" cx="37.79" cy="28.5" r="28.84"/>
      <circle fill="none" cx="37.79" cy="28.5" r="28.84" stroke="#BFBFBF" stroke-width="5.5"/>
      <path fill="#BFBFBF" d="M46.129,20.557v13.085h-3.656v15.542h-9.944V33.643h-3.656V20.557 c0-0.572,0.2-1.057,0.599-1.457c0.401-0.399,0.887-0.6,1.457-0.6h13.144c0.533,0,1.01,0.2,1.428,0.6 C45.918,19.5,46.129,19.986,46.129,20.557z
@@ -464,7 +438,7 @@ text:hover + .dl_el {display:block;}
   </g></g>
   </a>
 </g>
-  <g class="dl_el" transform="translate(69.1,548.4)">
+  <g class="dl_el" transform="translate(69.1,548.0)">
     <g class="dl_el_balloon">
       <foreignObject x="0" y="0" width="250" height="500">
       <div xmlns="http://www.w3.org/1999/xhtml" class="dl_fe" style="height:90px">
